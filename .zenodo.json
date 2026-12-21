@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20093: Globalization and Health: Political Grand Challenges",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20093: Globalization and Health: Political Grand Challenges (Schrecker, RIPE 2019/2020)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "global-health",
+    "health-equity",
+    "political-economy",
+    "hlth-20093"
+  ]
+}
