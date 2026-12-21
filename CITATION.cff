@@ -8,6 +8,7 @@ authors:
 repository-code: "https://github.com/sntntHb/hlth-20093-globalization-health-politics-lean4"
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.25494917"
 date-released: "2026-12-22"
 keywords:
   - lean4
