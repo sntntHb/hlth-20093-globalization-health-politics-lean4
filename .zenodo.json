@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20093: Globalization and Health: Political Grand Challenges",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20093: Globalization and Health: Political Grand Challenges (Schrecker, RIPE 2019/2020)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20093: Globalization and Health: Political Grand Challenges",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20093</strong> (Ted Schrecker, <em>Globalization and health: political grand challenges</em>, <em>Review of International Political Economy</em>, 2019/2020, DOI: 10.1080/09692290.2019.1607768), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Globalization and Health: Political Grand Challenges</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>fiscal_space_austerity_health_coverage_gain</code> (fiscal space austerity health coverage gain) establishes <code>B / p1 − B / p0 = (B · (p0 − p1)) / (p0 · p1) ∧ B / p0 &lt; B / p1</code>; (2) <code>commercial_determinants_harm_tax_reduction</code> shows that for cohort scale <code>E &gt; 0</code>, lowering the adverse rate from <code>h0</code> to <code>h1</code> (<code>h1 &lt; h0</code>) yields an exact reduction of <code>E(h0 − h1) &gt; 0</code>; (3) <code>cross_border_health_solidarity_net_benefit</code> characterizes the net-benefit threshold <code>0 &lt; w·G − cT ↔ cT &lt; w·G</code>; (4) <code>global_political_economy_health_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · g0 i) &lt; finSum (fun i =&gt; N i · g1 i)</code>). A concrete exact-rational witness <code>globalization_health_politics_witness</code> over <code>RatQ</code> verifies <code>B = 6000, p0 = 150, p1 = 50</code> satisfying <code>B / p1 − B / p0 = 80 ∧ B / p0 &lt; B / p1</code>.</p><p>All proofs are machine-checked in <code>GlobalizationHealthPoliticsResolution.lean</code> (1,165 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20093-globalization-health-politics-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "health-equity",
     "political-economy",
     "hlth-20093"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1080/09692290.2019.1607768",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
